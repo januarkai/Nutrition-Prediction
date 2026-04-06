@@ -1,0 +1,123 @@
+2026-03-30 16:54:19  INFO     Train batches: 40 | Val batches: 11
+2026-03-30 16:54:19  INFO     Device: cpu
+2026-03-30 16:54:20  INFO     Model: simple_cnn  |  Params: 1,113,381
+2026-03-30 17:01:21  INFO     Train batches: 40 | Val batches: 11
+2026-03-30 17:01:21  INFO     Device: cuda
+2026-03-30 17:01:21  INFO     Model: simple_cnn  |  Params: 1,113,381
+2026-03-30 17:01:56  INFO     Train batches: 40 | Val batches: 11
+2026-03-30 17:01:56  INFO     Device: cuda
+2026-03-30 17:01:56  INFO     Model: simple_cnn  |  Params: 1,113,381
+2026-03-30 17:02:11  INFO     Epoch   1/80  train_loss=447.7408  val_loss=376.0717  mean_pmae=78184872.01%  lr=1.00e-03  [14.3s]
+2026-03-30 17:02:11  INFO       ✓ Saved best checkpoint (mean_pmae=78184872.01%)
+2026-03-30 17:03:12  INFO     Train batches: 40 | Val batches: 11
+2026-03-30 17:03:12  INFO     Device: cuda
+2026-03-30 17:03:12  INFO     Model: simple_cnn  |  Params: 1,113,381
+2026-03-30 17:03:36  INFO     Train batches: 40 | Val batches: 11
+2026-03-30 17:03:36  INFO     Device: cuda
+2026-03-30 17:03:36  INFO     Model: simple_cnn  |  Params: 1,113,381
+2026-03-30 17:03:50  INFO     Epoch   1/80  train_loss=447.7408  val_loss=376.0717  mean_pmae=78184872.00%  lr=1.00e-03  [13.8s]
+2026-03-30 17:03:50  INFO       ✓ Saved best checkpoint (mean_pmae=78184872.00%)
+2026-03-30 17:04:04  INFO     Epoch   2/80  train_loss=265.8084  val_loss=333.5557  mean_pmae=23258986.00%  lr=9.98e-04  [13.9s]
+2026-03-30 17:04:04  INFO       ✓ Saved best checkpoint (mean_pmae=23258986.00%)
+2026-03-30 17:04:17  INFO     Epoch   3/80  train_loss=203.5455  val_loss=204.7871  mean_pmae=27093868.00%  lr=9.97e-04  [13.4s]
+2026-03-30 17:04:31  INFO     Epoch   4/80  train_loss=190.0844  val_loss=218.9136  mean_pmae=44076568.00%  lr=9.94e-04  [14.2s]
+2026-03-30 17:04:45  INFO     Epoch   5/80  train_loss=188.2045  val_loss=191.3397  mean_pmae=45422268.00%  lr=9.90e-04  [14.1s]
+2026-03-30 17:05:00  INFO     Epoch   6/80  train_loss=186.0373  val_loss=315.8440  mean_pmae=77291760.00%  lr=9.86e-04  [14.3s]
+2026-03-30 17:05:13  INFO     Epoch   7/80  train_loss=183.6784  val_loss=192.7228  mean_pmae=32869844.00%  lr=9.81e-04  [13.2s]
+2026-03-30 17:05:26  INFO     Epoch   8/80  train_loss=180.8772  val_loss=198.9304  mean_pmae=41480320.00%  lr=9.76e-04  [13.5s]
+2026-03-30 17:05:40  INFO     Epoch   9/80  train_loss=182.3604  val_loss=195.2009  mean_pmae=42623576.00%  lr=9.69e-04  [14.2s]
+2026-03-30 17:05:54  INFO     Epoch  10/80  train_loss=180.5550  val_loss=190.4908  mean_pmae=34406164.00%  lr=9.62e-04  [13.4s]
+2026-03-30 17:06:07  INFO     Epoch  11/80  train_loss=180.8679  val_loss=201.4217  mean_pmae=68574024.00%  lr=9.54e-04  [13.3s]
+2026-03-30 17:06:21  INFO     Epoch  12/80  train_loss=179.0835  val_loss=227.5566  mean_pmae=69741184.00%  lr=9.46e-04  [14.1s]
+2026-03-30 17:06:35  INFO     Epoch  13/80  train_loss=176.3762  val_loss=241.5814  mean_pmae=62357408.00%  lr=9.36e-04  [13.6s]
+2026-03-30 17:06:49  INFO     Epoch  14/80  train_loss=173.6071  val_loss=250.1124  mean_pmae=60678164.00%  lr=9.26e-04  [13.6s]
+2026-03-30 17:07:02  INFO     Epoch  15/80  train_loss=176.5588  val_loss=176.5417  mean_pmae=40336968.00%  lr=9.16e-04  [13.6s]
+2026-03-30 17:07:16  INFO     Epoch  16/80  train_loss=170.2099  val_loss=209.7268  mean_pmae=48530656.00%  lr=9.05e-04  [13.5s]
+2026-03-30 17:07:30  INFO     Epoch  17/80  train_loss=167.7095  val_loss=176.6427  mean_pmae=34989640.00%  lr=8.93e-04  [14.5s]
+2026-03-30 17:07:44  INFO     Epoch  18/80  train_loss=168.2497  val_loss=178.6784  mean_pmae=42778348.00%  lr=8.80e-04  [13.3s]
+2026-03-30 17:07:57  INFO     Epoch  19/80  train_loss=172.8379  val_loss=182.4964  mean_pmae=34072640.00%  lr=8.67e-04  [13.6s]
+2026-03-30 17:08:11  INFO     Epoch  20/80  train_loss=164.2524  val_loss=169.3997  mean_pmae=36263964.00%  lr=8.54e-04  [13.9s]
+2026-03-30 17:08:26  INFO     Epoch  21/80  train_loss=158.2165  val_loss=171.5853  mean_pmae=45755656.00%  lr=8.40e-04  [14.9s]
+2026-03-30 17:08:40  INFO     Epoch  22/80  train_loss=158.0263  val_loss=199.7459  mean_pmae=28677686.00%  lr=8.25e-04  [14.0s]
+2026-03-30 17:08:40  INFO     Early stopping at epoch 22 (no improvement for 20 epochs)
+2026-03-30 17:08:40  INFO     
+=== Final validation metrics ===
+2026-03-30 17:08:40  INFO       total_calories        MAE= 116.405   PMAE= 62.99%
+  total_mass            MAE=  52.794   PMAE= 50.08%
+  total_fat             MAE=   9.008   PMAE=34656204.00%
+  total_carb            MAE=   9.265   PMAE=108732024.00%
+  total_protein         MAE=  12.273   PMAE= 89.26%
+  mean_pmae             28677686.00%
+2026-03-30 17:08:40  INFO     
+Best mean PMAE: 23258986.00%
+2026-03-30 17:08:43  INFO     Training plots saved to visualization/training/simple_cnn/
+2026-03-30 18:04:07  INFO     Train batches: 40 | Val batches: 11
+2026-03-30 18:04:07  INFO     Device: cuda
+2026-03-30 18:04:07  INFO     Model: simple_cnn  |  Params: 1,113,381
+2026-03-30 18:04:21  INFO     Epoch   1/80  train_loss=447.7408  val_loss=376.0717  mean_pmae=157.16%  lr=1.00e-03  [13.7s]
+2026-03-30 18:04:21  INFO       ✓ Saved best checkpoint (mean_pmae=157.16%)
+2026-03-30 18:04:35  INFO     Epoch   2/80  train_loss=265.8084  val_loss=333.5557  mean_pmae=75.75%  lr=9.98e-04  [13.8s]
+2026-03-30 18:04:35  INFO       ✓ Saved best checkpoint (mean_pmae=75.75%)
+2026-03-30 18:04:49  INFO     Epoch   3/80  train_loss=203.5455  val_loss=204.7871  mean_pmae=110.25%  lr=9.97e-04  [14.3s]
+2026-03-30 18:05:02  INFO     Epoch   4/80  train_loss=190.0844  val_loss=218.9136  mean_pmae=139.31%  lr=9.94e-04  [13.1s]
+2026-03-30 18:05:16  INFO     Epoch   5/80  train_loss=188.2045  val_loss=191.3397  mean_pmae=107.81%  lr=9.90e-04  [13.9s]
+2026-03-30 18:05:29  INFO     Epoch   6/80  train_loss=186.0373  val_loss=315.8440  mean_pmae=217.47%  lr=9.86e-04  [12.8s]
+2026-03-30 18:05:42  INFO     Epoch   7/80  train_loss=183.6784  val_loss=192.7228  mean_pmae=99.27%  lr=9.81e-04  [13.4s]
+2026-03-30 18:05:56  INFO     Epoch   8/80  train_loss=180.8772  val_loss=198.9304  mean_pmae=115.48%  lr=9.76e-04  [13.2s]
+2026-03-30 18:06:09  INFO     Epoch   9/80  train_loss=182.3604  val_loss=195.2009  mean_pmae=104.11%  lr=9.69e-04  [13.5s]
+2026-03-30 18:06:23  INFO     Epoch  10/80  train_loss=180.5550  val_loss=190.4908  mean_pmae=105.37%  lr=9.62e-04  [13.7s]
+2026-03-30 18:06:36  INFO     Epoch  11/80  train_loss=180.8679  val_loss=201.4217  mean_pmae=146.23%  lr=9.54e-04  [13.3s]
+2026-03-30 18:06:50  INFO     Epoch  12/80  train_loss=179.0835  val_loss=227.5566  mean_pmae=169.57%  lr=9.46e-04  [13.6s]
+2026-03-30 18:07:03  INFO     Epoch  13/80  train_loss=176.3762  val_loss=241.5814  mean_pmae=170.84%  lr=9.36e-04  [13.4s]
+2026-03-30 18:07:16  INFO     Epoch  14/80  train_loss=173.6071  val_loss=250.1124  mean_pmae=157.86%  lr=9.26e-04  [13.1s]
+2026-03-30 18:07:29  INFO     Epoch  15/80  train_loss=176.5588  val_loss=176.5417  mean_pmae=100.15%  lr=9.16e-04  [13.3s]
+2026-03-30 18:07:43  INFO     Epoch  16/80  train_loss=170.2099  val_loss=209.7268  mean_pmae=137.58%  lr=9.05e-04  [13.2s]
+2026-03-30 18:07:56  INFO     Epoch  17/80  train_loss=167.7095  val_loss=176.6427  mean_pmae=77.88%  lr=8.93e-04  [13.4s]
+2026-03-30 18:08:10  INFO     Epoch  18/80  train_loss=168.2497  val_loss=178.6784  mean_pmae=87.54%  lr=8.80e-04  [13.9s]
+2026-03-30 18:08:24  INFO     Epoch  19/80  train_loss=172.8379  val_loss=182.4964  mean_pmae=82.53%  lr=8.67e-04  [13.7s]
+2026-03-30 18:08:37  INFO     Epoch  20/80  train_loss=164.2524  val_loss=169.3997  mean_pmae=94.49%  lr=8.54e-04  [13.4s]
+2026-03-30 18:08:50  INFO     Epoch  21/80  train_loss=158.2165  val_loss=171.5853  mean_pmae=83.42%  lr=8.40e-04  [13.2s]
+2026-03-30 18:09:04  INFO     Epoch  22/80  train_loss=158.0263  val_loss=199.7459  mean_pmae=68.68%  lr=8.25e-04  [13.6s]
+2026-03-30 18:09:04  INFO       ✓ Saved best checkpoint (mean_pmae=68.68%)
+2026-03-30 18:09:17  INFO     Epoch  23/80  train_loss=152.8365  val_loss=182.5940  mean_pmae=83.29%  lr=8.10e-04  [13.5s]
+2026-03-30 18:09:31  INFO     Epoch  24/80  train_loss=156.7852  val_loss=218.1528  mean_pmae=62.13%  lr=7.94e-04  [13.8s]
+2026-03-30 18:09:31  INFO       ✓ Saved best checkpoint (mean_pmae=62.13%)
+2026-03-30 18:09:44  INFO     Epoch  25/80  train_loss=150.2904  val_loss=160.4617  mean_pmae=94.03%  lr=7.78e-04  [13.3s]
+2026-03-30 18:09:59  INFO     Epoch  26/80  train_loss=147.7574  val_loss=156.1552  mean_pmae=81.13%  lr=7.61e-04  [14.3s]
+2026-03-30 18:10:13  INFO     Epoch  27/80  train_loss=149.2316  val_loss=169.8678  mean_pmae=83.41%  lr=7.45e-04  [13.8s]
+2026-03-30 18:10:26  INFO     Epoch  28/80  train_loss=144.6169  val_loss=179.6860  mean_pmae=64.75%  lr=7.27e-04  [13.9s]
+2026-03-30 18:10:41  INFO     Epoch  29/80  train_loss=146.8623  val_loss=154.4395  mean_pmae=84.32%  lr=7.10e-04  [14.6s]
+2026-03-30 18:10:54  INFO     Epoch  30/80  train_loss=143.0471  val_loss=191.2938  mean_pmae=61.97%  lr=6.92e-04  [13.4s]
+2026-03-30 18:10:54  INFO       ✓ Saved best checkpoint (mean_pmae=61.97%)
+2026-03-30 18:11:09  INFO     Epoch  31/80  train_loss=142.6015  val_loss=193.9097  mean_pmae=124.23%  lr=6.73e-04  [14.2s]
+2026-03-30 18:11:22  INFO     Epoch  32/80  train_loss=139.5598  val_loss=152.1484  mean_pmae=95.83%  lr=6.55e-04  [13.9s]
+2026-03-30 18:11:37  INFO     Epoch  33/80  train_loss=137.0322  val_loss=185.3164  mean_pmae=115.19%  lr=6.36e-04  [14.2s]
+2026-03-30 18:11:51  INFO     Epoch  34/80  train_loss=137.2879  val_loss=165.3348  mean_pmae=66.68%  lr=6.17e-04  [14.8s]
+2026-03-30 18:12:05  INFO     Epoch  35/80  train_loss=133.5338  val_loss=178.8574  mean_pmae=63.04%  lr=5.98e-04  [13.8s]
+2026-03-30 18:12:19  INFO     Epoch  36/80  train_loss=133.8163  val_loss=148.3240  mean_pmae=71.89%  lr=5.79e-04  [13.8s]
+2026-03-30 18:12:32  INFO     Epoch  37/80  train_loss=132.1420  val_loss=149.5977  mean_pmae=83.54%  lr=5.59e-04  [13.3s]
+2026-03-30 18:12:47  INFO     Epoch  38/80  train_loss=131.2360  val_loss=226.7731  mean_pmae=163.39%  lr=5.40e-04  [14.1s]
+2026-03-30 18:13:00  INFO     Epoch  39/80  train_loss=128.9074  val_loss=145.0578  mean_pmae=63.88%  lr=5.20e-04  [13.5s]
+2026-03-30 18:13:14  INFO     Epoch  40/80  train_loss=131.9928  val_loss=178.7182  mean_pmae=116.14%  lr=5.01e-04  [13.7s]
+2026-03-30 18:13:27  INFO     Epoch  41/80  train_loss=127.0901  val_loss=142.5459  mean_pmae=69.41%  lr=4.81e-04  [13.8s]
+2026-03-30 18:13:41  INFO     Epoch  42/80  train_loss=127.6183  val_loss=187.6292  mean_pmae=67.35%  lr=4.61e-04  [13.8s]
+2026-03-30 18:13:55  INFO     Epoch  43/80  train_loss=128.6797  val_loss=148.5205  mean_pmae=83.93%  lr=4.42e-04  [13.9s]
+2026-03-30 18:14:09  INFO     Epoch  44/80  train_loss=123.3652  val_loss=149.5622  mean_pmae=64.67%  lr=4.22e-04  [14.0s]
+2026-03-30 18:14:23  INFO     Epoch  45/80  train_loss=122.5640  val_loss=187.2605  mean_pmae=128.43%  lr=4.03e-04  [13.7s]
+2026-03-30 18:14:36  INFO     Epoch  46/80  train_loss=124.7034  val_loss=158.4189  mean_pmae=116.34%  lr=3.84e-04  [13.6s]
+2026-03-30 18:14:50  INFO     Epoch  47/80  train_loss=123.5075  val_loss=175.1272  mean_pmae=72.91%  lr=3.65e-04  [13.7s]
+2026-03-30 18:15:04  INFO     Epoch  48/80  train_loss=120.5973  val_loss=205.2561  mean_pmae=145.07%  lr=3.46e-04  [13.4s]
+2026-03-30 18:15:17  INFO     Epoch  49/80  train_loss=115.2141  val_loss=144.5273  mean_pmae=67.09%  lr=3.28e-04  [13.4s]
+2026-03-30 18:15:31  INFO     Epoch  50/80  train_loss=116.5233  val_loss=142.2540  mean_pmae=78.17%  lr=3.09e-04  [14.0s]
+2026-03-30 18:15:31  INFO     Early stopping at epoch 50 (no improvement for 20 epochs)
+2026-03-30 18:15:31  INFO     
+=== Final validation metrics ===
+2026-03-30 18:15:31  INFO       total_calories        MAE=  71.144   PMAE= 49.65%
+  total_mass            MAE=  47.144   PMAE= 35.08%
+  total_fat             MAE=   6.037   PMAE=100.69%
+  total_carb            MAE=   9.053   PMAE= 88.92%
+  total_protein         MAE=   8.877   PMAE=116.54%
+  mean_pmae              78.17%
+2026-03-30 18:15:31  INFO     
+Best mean PMAE: 61.97%
+2026-03-30 18:15:34  INFO     Training plots saved to visualization/training/simple_cnn/

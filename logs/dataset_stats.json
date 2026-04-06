@@ -1,0 +1,156 @@
+{
+  "channel_stats": {
+    "dataset": {
+      "mean": [
+        0.4894554930118223,
+        0.47127357746164006,
+        0.4395139187884827
+      ],
+      "std": [
+        0.054298147728371625,
+        0.060229347982049666,
+        0.06501274616358205
+      ]
+    },
+    "imagenet": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "target_stats": {
+    "train": {
+      "total_calories": {
+        "count": 2605,
+        "mean": 252.384,
+        "std": 219.545,
+        "min": 0.0,
+        "median": 203.87,
+        "max": 3943.325
+      },
+      "total_mass": {
+        "count": 2605,
+        "mean": 214.771,
+        "std": 163.909,
+        "min": 1.0,
+        "median": 175.0,
+        "max": 3051.0
+      },
+      "total_fat": {
+        "count": 2605,
+        "mean": 12.481,
+        "std": 13.164,
+        "min": 0.0,
+        "median": 8.763,
+        "max": 106.343
+      },
+      "total_carb": {
+        "count": 2605,
+        "mean": 19.488,
+        "std": 22.896,
+        "min": 0.0,
+        "median": 15.36,
+        "max": 844.569
+      },
+      "total_protein": {
+        "count": 2605,
+        "mean": 17.777,
+        "std": 19.955,
+        "min": 0.0,
+        "median": 11.185,
+        "max": 147.492
+      }
+    },
+    "test": {
+      "total_calories": {
+        "count": 657,
+        "mean": 265.435,
+        "std": 219.863,
+        "min": 2.07,
+        "median": 236.347,
+        "max": 1158.99
+      },
+      "total_mass": {
+        "count": 657,
+        "mean": 215.81,
+        "std": 151.675,
+        "min": 5.0,
+        "median": 183.0,
+        "max": 937.0
+      },
+      "total_fat": {
+        "count": 657,
+        "mean": 13.704,
+        "std": 14.846,
+        "min": 0.0,
+        "median": 9.225,
+        "max": 84.153
+      },
+      "total_carb": {
+        "count": 657,
+        "mean": 18.983,
+        "std": 15.467,
+        "min": 0.0,
+        "median": 15.48,
+        "max": 98.616
+      },
+      "total_protein": {
+        "count": 657,
+        "mean": 18.908,
+        "std": 20.386,
+        "min": 0.072,
+        "median": 13.1,
+        "max": 141.708
+      }
+    },
+    "all": {
+      "total_calories": {
+        "count": 4768,
+        "mean": 223.981,
+        "std": 312.584,
+        "min": 0.0,
+        "median": 154.299,
+        "max": 9485.815
+      },
+      "total_mass": {
+        "count": 4768,
+        "mean": 191.43,
+        "std": 275.047,
+        "min": 1.0,
+        "median": 145.0,
+        "max": 7975.0
+      },
+      "total_fat": {
+        "count": 4768,
+        "mean": 11.257,
+        "std": 24.938,
+        "min": 0.0,
+        "median": 6.483,
+        "max": 875.541
+      },
+      "total_carb": {
+        "count": 4768,
+        "mean": 17.852,
+        "std": 29.129,
+        "min": 0.0,
+        "median": 12.713,
+        "max": 844.569
+      },
+      "total_protein": {
+        "count": 4768,
+        "mean": 15.199,
+        "std": 18.728,
+        "min": 0.0,
+        "median": 8.259,
+        "max": 147.492
+      }
+    }
+  }
+}

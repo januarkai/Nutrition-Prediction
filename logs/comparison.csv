@@ -1,0 +1,4 @@
+model,n_params,total_calories_mae,total_calories_pmae,total_mass_mae,total_mass_pmae,total_fat_mae,total_fat_pmae,total_carb_mae,total_carb_pmae,total_protein_mae,total_protein_pmae,mean_pmae
+simple_cnn,1113381,108.303,49.19,55.579,37.14,7.965,73.25,9.678,80.05,9.756,70.28,61.98
+mobilenetv2,659461,148.196,48.77,101.22,46.97,5.213,54.75,5.015,41.17,6.254,44.75,47.28
+vit,87247621,72.225,36.29,55.624,30.09,5.973,62.86,9.221,74.35,8.016,52.18,51.16

@@ -1,0 +1,48 @@
+2026-03-30 18:54:55  INFO     
+───────────────────────────────────────────────────────
+2026-03-30 18:54:55  INFO       SIMPLE_CNN  |  Checkpoint epoch: 30  |  Params: 1,113,381
+2026-03-30 18:54:55  INFO     ───────────────────────────────────────────────────────
+2026-03-30 18:54:58  INFO       total_calories        MAE= 108.303   PMAE= 49.19%
+  total_mass            MAE=  55.579   PMAE= 37.14%
+  total_fat             MAE=   7.965   PMAE= 73.25%
+  total_carb            MAE=   9.678   PMAE= 80.05%
+  total_protein         MAE=   9.756   PMAE= 70.28%
+  mean_pmae              61.98%
+2026-03-30 18:55:01  INFO     
+───────────────────────────────────────────────────────
+2026-03-30 18:55:01  INFO       MOBILENETV2  |  Checkpoint epoch: 50  |  Params: 659,461
+2026-03-30 18:55:01  INFO     ───────────────────────────────────────────────────────
+2026-03-30 18:55:03  INFO       total_calories        MAE= 148.196   PMAE= 48.77%
+  total_mass            MAE= 101.220   PMAE= 46.97%
+  total_fat             MAE=   5.213   PMAE= 54.75%
+  total_carb            MAE=   5.015   PMAE= 41.17%
+  total_protein         MAE=   6.254   PMAE= 44.75%
+  mean_pmae              47.28%
+2026-03-30 18:55:09  INFO     
+───────────────────────────────────────────────────────
+2026-03-30 18:55:09  INFO       VIT  |  Checkpoint epoch: 40  |  Params: 87,247,621
+2026-03-30 18:55:09  INFO     ───────────────────────────────────────────────────────
+2026-03-30 18:55:13  INFO       total_calories        MAE=  72.225   PMAE= 36.29%
+  total_mass            MAE=  55.624   PMAE= 30.09%
+  total_fat             MAE=   5.973   PMAE= 62.86%
+  total_carb            MAE=   9.221   PMAE= 74.35%
+  total_protein         MAE=   8.016   PMAE= 52.18%
+  mean_pmae              51.16%
+2026-03-30 18:55:15  INFO     
+
+=== MODEL COMPARISON (Test Set) ===
+2026-03-30 18:55:15  INFO     
+Mean PMAE (lower is better):
+2026-03-30 18:55:15  INFO           model   n_params  mean_pmae
+ simple_cnn  1,113,381      61.98
+mobilenetv2    659,461      47.28
+        vit 87,247,621      51.16
+2026-03-30 18:55:15  INFO     
+Detailed per-nutrient PMAE (%):
+2026-03-30 18:55:15  INFO           model  total_calories_pmae  total_mass_pmae  total_fat_pmae  total_carb_pmae  total_protein_pmae
+ simple_cnn                49.19            37.14           73.25            80.05               70.28
+mobilenetv2                48.77            46.97           54.75            41.17               44.75
+        vit                36.29            30.09           62.86            74.35               52.18
+2026-03-30 18:55:15  INFO     
+Results saved to /home/vixmoai/Desktop/VIXMO/sueb/nutrition/logs/comparison.csv
+2026-03-30 18:55:15  INFO     Comparison plots saved to visualization/

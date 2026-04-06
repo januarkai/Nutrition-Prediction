@@ -1,0 +1,41 @@
+2026-03-30 16:52:18  INFO     Dataset root : dataset
+2026-03-30 16:52:18  INFO     Output dir   : /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda
+2026-03-30 16:52:18  INFO     
+Loading metadata...
+2026-03-30 16:52:18  INFO     Total dishes after dropna : 4,768
+2026-03-30 16:52:18  INFO     
+[1/7] Target distributions...
+2026-03-30 16:52:20  INFO       Saved: /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/01_target_distributions.png
+2026-03-30 16:52:20  INFO     [2/7] Correlation heatmap...
+2026-03-30 16:52:20  INFO       Saved: /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/02_correlations.png
+2026-03-30 16:52:20  INFO     [3/7] Box plots...
+2026-03-30 16:52:21  INFO       Saved: /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/03_boxplots.png
+2026-03-30 16:52:21  INFO     [4/7] Scatter matrix (pairplot)...
+2026-03-30 16:52:25  INFO       Saved: /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/04_scatter_matrix.png
+2026-03-30 16:52:25  INFO     [5/7] Sample image grid...
+2026-03-30 16:52:27  INFO       Saved: /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/05_sample_images.png
+2026-03-30 16:52:27  INFO     [6/7] Split size chart...
+2026-03-30 16:52:27  INFO       Saved: /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/06_split_sizes.png
+2026-03-30 16:52:27  INFO     [7/7] Calorie composition analysis...
+2026-03-30 16:52:28  INFO       Saved: /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/07_calorie_analysis.png
+2026-03-30 16:52:28  INFO     Summary stats CSV...
+2026-03-30 16:52:28  INFO     
+=== Dataset Statistics Summary ===
+2026-03-30 16:52:28  INFO     
+  [TRAIN]  n = 2,605
+2026-03-30 16:52:28  INFO         total_calories          mean=   252.4  ±  219.5  [0 – 3943]
+2026-03-30 16:52:28  INFO         total_mass              mean=   214.8  ±  163.9  [1 – 3051]
+2026-03-30 16:52:28  INFO         total_fat               mean=    12.5  ±   13.2  [0 – 106]
+2026-03-30 16:52:28  INFO         total_carb              mean=    19.5  ±   22.9  [0 – 845]
+2026-03-30 16:52:28  INFO         total_protein           mean=    17.8  ±   19.9  [0 – 147]
+2026-03-30 16:52:28  INFO     
+  [TEST]  n = 657
+2026-03-30 16:52:28  INFO         total_calories          mean=   265.4  ±  219.9  [2 – 1159]
+2026-03-30 16:52:28  INFO         total_mass              mean=   215.8  ±  151.7  [5 – 937]
+2026-03-30 16:52:28  INFO         total_fat               mean=    13.7  ±   14.8  [0 – 84]
+2026-03-30 16:52:28  INFO         total_carb              mean=    19.0  ±   15.5  [0 – 99]
+2026-03-30 16:52:28  INFO         total_protein           mean=    18.9  ±   20.4  [0 – 142]
+2026-03-30 16:52:28  INFO     
+  Full stats → /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda/summary_stats.csv
+2026-03-30 16:52:28  INFO     
+EDA complete. All outputs saved to /home/vixmoai/Desktop/VIXMO/sueb/nutrition/visualization/eda
